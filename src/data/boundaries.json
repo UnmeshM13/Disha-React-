@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Restricted Zone - Mumbai Harbour",
+    "type": "restricted",
+    "coordinates": [
+      [18.9600, 72.7900],
+      [18.9600, 72.8600],
+      [18.9000, 72.8600],
+      [18.9000, 72.7900]
+    ]
+  },
+  {
+    "name": "Caution Zone - Shallow Waters Kochi",
+    "type": "caution",
+    "coordinates": [
+      [9.9600, 76.2200],
+      [9.9600, 76.2800],
+      [9.9000, 76.2800],
+      [9.9000, 76.2200]
+    ]
+  },
+  {
+    "name": "No Entry - Singapore Strait West",
+    "type": "restricted",
+    "coordinates": [
+      [1.3000, 103.6000],
+      [1.3000, 103.7500],
+      [1.2000, 103.7500],
+      [1.2000, 103.6000]
+    ]
+  }
+]
